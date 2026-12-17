@@ -2478,6 +2478,7 @@ def main() -> None:
         path = os.path.join("output", "entry.png")
         with open(path, "wb") as fh:
             fh.write(data)
+    assert 0 < len(data) <= 1024 * 1024
     print(f"wrote {path} ({len(data)} bytes)")
 
 
